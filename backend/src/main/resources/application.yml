@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/streaming
+    username: streaming
+    password: streaming
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwtSecret: ChangeMeSecretForDev
+  jwtExpirationMs: 3600000
